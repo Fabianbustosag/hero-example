@@ -5,6 +5,7 @@ import { BasicDatePicker } from "./components/BasicDatePicker";
 import { BasicForm } from "./components/BasicForm";
 import { BasicToast } from "./components/BasicToast";
 import { BasicTable } from "./components/BasicTable";
+import { BasicModal } from "./components/BasicModal";
 
 export default function App() {
   return (
@@ -20,10 +21,15 @@ export default function App() {
         </section>
 
         {/* Sección de formularios */}
-        <section className="flex flex-col justify-center items-center gap-6">
+        <section className="flex flex-col justify-center items-center gap-6 ">
           <BasicAlert />
-          <BasicForm />
-          <BasicToast />
+          <div className="w-[400px] h-[300px] border rounded-xl flex items-center justify-center">
+            <BasicForm />
+          </div>
+          <div className="w-[600px] h-[100px] border rounded-xl flex flex-col items-center justify-center bg-gray-100">
+            <BasicToast />
+            <BasicModal />
+          </div>
         </section>
 
         {/* Sección de tabla */}
